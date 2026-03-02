@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "zenith-cache"
+version = "1.0.0"
+description = "A production-grade, thread-safe Database Buffer Pool Manager in Python"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ZenithCache Team"}]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov>=4.0", "pytest-timeout>=2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
